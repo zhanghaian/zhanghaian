@@ -11,6 +11,6 @@
 
 <img src="https://komarev.com/ghpvc/?username=zhanghaian&style=flat-square&color=00e7ff&label=Profile+Views" alt="Profile views" />
 
-**Building slowly. Shipping consistently.**
+**Somebody has to win, so why not be me?🤍**
 
 </div>
