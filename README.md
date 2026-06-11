@@ -13,4 +13,9 @@
 
 **Somebody has to win, so why not be me?🤍**
 
+<br />
+<br />
+
+<img src="./assets/daily/01.png" alt="Keep moving forward" width="720" />
+
 </div>
